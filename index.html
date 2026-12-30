@@ -75,7 +75,7 @@ function flip(btn,card){
  btn.classList.add("open");btn.disabled=true;btn.setAttribute("aria-label","Открытая карточка");
  if(!first){first={btn,card};return}
  second={btn,card};moves++;$("moves").textContent=moves;
- if(first.card===second.card){
+ if(first.card.p===second.card.p){
   first.btn.classList.replace("open","matched");second.btn.classList.replace("open","matched");
   first.btn.setAttribute("aria-label","Найденная пара");second.btn.setAttribute("aria-label","Найденная пара");
   first=second=null;found++;updateProgress();if(found===levelData[level].pairs)completeLevel();
